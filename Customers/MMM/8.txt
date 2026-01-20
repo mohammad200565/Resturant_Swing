@@ -1,0 +1,24 @@
+New
+M
+6
+Shawrma
+2
+15000
+Hamburger
+3
+20000
+Tea
+7
+11000
+Cappuccino
+2
+25000
+HotChocolate
+1
+18000
+ApplePie
+6
+20000
+0
+355000
+2025-01-09 20:16:27

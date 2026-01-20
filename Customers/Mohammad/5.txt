@@ -1,0 +1,18 @@
+New
+Inside Restaurant
+4
+OrangeJuice
+5
+15000
+Hotdog
+7
+20000
+AppleJuice
+5
+16000
+HotChocolate
+2
+18000
+0
+331000
+2025-01-19 20:16:27

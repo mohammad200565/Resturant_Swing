@@ -1,0 +1,21 @@
+Finished
+Inside Restaurant
+5
+KossaMohshi
+2
+20000
+PineappleJuice
+5
+18000
+MilkshakeStrawberry
+3
+15500
+Custard
+1
+22000
+StrawberryCake
+9
+13000
+500000
+815500
+2025-02-02 17:24:15

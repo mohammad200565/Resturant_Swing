@@ -1,0 +1,24 @@
+Canceled
+Inside Restaurant
+6
+Zinger
+1
+50000
+Hotdog
+1
+20000
+AppleJuice
+1
+16000
+PineappleJuice
+1
+18000
+OrangeJuice
+2
+15000
+ApplePie
+2
+20000
+20000
+194000
+2025-01-19 20:16:27

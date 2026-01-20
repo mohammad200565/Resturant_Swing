@@ -1,0 +1,15 @@
+Finished
+Inside Restaurant
+3
+Custard
+3
+22000
+StrawberryCake
+4
+13000
+Hamburger
+2
+20000
+0
+158000
+2025-01-20 17:01:41

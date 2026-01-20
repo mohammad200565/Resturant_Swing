@@ -1,0 +1,28 @@
+Shawrma
+Photos/Shawarma.jpg
+Grilled Chicken, Mushroom, Pickles, and Mayo.
+15000
+Zinger
+Photos/Zinger.jpg
+FriedChicken, Cheese, Mushroom, Mortadell, and Mayo.
+50000
+Hotdog
+Photos/Hotdog.jpg
+Sausage, Mustard, Ketchup, and Mayo.
+20000
+Crispy
+Photos/Crispy.jpg
+Crispy Chicken, Lettuce, Tomato, and Mayo.
+30000
+Escalope
+Photos/Escalope.jpg
+Chicken, Lettuce, Tomato, Ketchup, and Mayo.
+45000
+KossaMohshi
+Photos/KossaMohshi.jpg
+Tomato, Kossa, Rice, Water, and Oil
+20000
+Hamburger
+Photos/Hamburger.jpg
+Beef, FrechFries, Cheese, Onion, Ketchup and Mayo.
+20000

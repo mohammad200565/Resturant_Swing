@@ -1,0 +1,18 @@
+Finished
+Inside Restaurant
+4
+MilkshakeStrawberry
+5
+15500
+StrawberryJuice
+1
+17000
+CheeseCake
+4
+25000
+Crepe
+1
+15000
+0
+209500
+2025-01-19 20:16:27

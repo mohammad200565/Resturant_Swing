@@ -1,0 +1,18 @@
+New
+Inside Restaurant
+4
+PineappleJuice
+2
+18000
+StrawberryJuice
+3
+17000
+Zinger
+4
+50000
+KossaMohshi
+6
+20000
+5000
+412000
+2025-01-19 20:16:27

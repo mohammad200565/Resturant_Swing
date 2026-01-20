@@ -1,0 +1,33 @@
+BeingPrepared
+Inside Restaurant
+9
+Crispy
+8
+30000
+KossaMohshi
+6
+20000
+Zinger
+5
+50000
+OrangeJuice
+12
+15000
+AppleJuice
+1
+16000
+StrawberryJuice
+9
+17000
+GreenTea
+2
+12000
+CheeseCake
+7
+25000
+ChocolateCake
+2
+23000
+5000
+1209000
+2025-01-19 20:16:27

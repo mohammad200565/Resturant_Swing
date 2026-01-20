@@ -1,0 +1,15 @@
+New
+Inside Restaurant
+3
+OrangeJuice
+5
+15000
+StrawberryJuice
+3
+17000
+ApplePie
+7
+20000
+500
+266500
+2025-01-19 20:16:27

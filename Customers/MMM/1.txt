@@ -1,0 +1,24 @@
+Canceled
+Inside Restaurant
+6
+MilkshakeStrawberry
+6
+15500
+OrangeJuice
+75
+15000
+MilkshakeVanilla
+23
+20000
+Hotdog
+3
+20000
+KossaMohshi
+1
+20000
+Brownies
+8
+34000
+0
+2030000
+2024-01-10 20:16:27

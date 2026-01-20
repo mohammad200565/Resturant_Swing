@@ -1,0 +1,21 @@
+BeingPrepared
+Inside Restaurant
+5
+StrawberryJuice
+14
+17000
+AppleJuice
+1
+16000
+PineappleJuice
+3
+18000
+CheeseCake
+5
+25000
+Crepe
+6
+15000
+0
+523000
+2025-01-19 20:16:27

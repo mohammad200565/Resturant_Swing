@@ -1,0 +1,27 @@
+New
+Inside Restaurant
+7
+AppleJuice
+2
+16000
+StrawberryJuice
+2
+17000
+Cappuccino
+1
+25000
+CheeseCake
+5
+25000
+ChocolateCake
+1
+23000
+Crepe
+3
+15000
+Zinger
+5
+50000
+50
+534050
+2026-01-07 15:31:50

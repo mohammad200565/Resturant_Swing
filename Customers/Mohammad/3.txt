@@ -1,0 +1,24 @@
+New
+PoPo
+6
+AppleJuice
+8
+16000
+Tea
+12
+11000
+Tiramisu
+65
+20000
+Crepe
+78
+15000
+Shawrma
+6
+15000
+Hotdog
+7
+20000
+800
+2960800
+2025-01-19 20:16:27

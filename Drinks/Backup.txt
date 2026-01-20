@@ -1,0 +1,35 @@
+OrangeJuice
+Photos\Orange Juice.jpg
+15000
+PineappleJuice
+Photos\Pineapple juice.jpg
+18000
+AppleJuice
+Photos/Apple juice.jpg
+16000
+StrawberryJuice
+Photos/Strawberry juice.png
+17000
+MilkshakeStrawberry
+Photos/Milkshake strawberry.jpg
+15500
+MilkshakeChocolate
+Photos/Milkshake Chocolate.jpg
+17000
+MilkshakeVanilla
+Photos/Milkshake Vanilla.jpg
+20000
+Coffee
+Photos/Coffee.jpg
+10000
+CappuccinoPhotos/Cappuccino.jpg
+25000
+HotChocolate
+Photos/HotChocolate.jpg
+18000
+Tea
+Photos/Tea.jpg
+11000
+GreenTea
+Photos/GreenTea.jpg
+12000
